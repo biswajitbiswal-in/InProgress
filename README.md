@@ -1,4 +1,4 @@
-💳 Digital Visiting Card (HTML & CSS)
+💳 Digital Visiting Card (HTML & css )
 This project is a simple and responsive Digital Visiting Card created using HTML and CSS. It displays personal or business information in a modern card-style layout that can be easily shared online. The design is lightweight, fast, and works smoothly on both desktop and mobile devices.
 
 🚀 Features
