@@ -2,42 +2,636 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-    <title>DIGITAL CARD</title>
-    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Metadata -->
+    <title>Biswajit Biswal — Web Developer &amp; Tech Enthusiast</title>
+    <meta
+      name="description"
+      content="Personal digital identity of Biswajit Biswal — Web Developer & Tech Enthusiast. Turning ideas into functional digital experiences across full-stack web development and emerging AI."
+    />
+    <meta name="author" content="Biswajit Biswal" />
+    <meta name="theme-color" content="#080808" />
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Biswajit Biswal — Web Developer" />
+    <meta
+      property="og:description"
+      content="Web Developer & Tech Enthusiast. I turn ideas into functional digital experiences."
+    />
+    <meta property="og:image" content="profile.jpg" />
+    <meta property="profile:first_name" content="Biswajit" />
+    <meta property="profile:last_name" content="Biswal" />
+    <meta property="profile:username" content="biswajitbiswal-in" />
+
+    <!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Biswajit Biswal — Web Developer" />
+    <meta
+      name="twitter:description"
+      content="Web Developer & Tech Enthusiast. I turn ideas into functional digital experiences."
+    />
+    <meta name="twitter:image" content="profile.jpg" />
+
+    <!-- Custom SVG Favicon -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080808'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23ffffff' stroke-opacity='0.14' stroke-width='2'/%3E%3Ctext x='11' y='44' font-family='sans-serif' font-weight='700' font-size='28' fill='%23F5F5F5'%3EBB%3C/text%3E%3Ccircle cx='53' cy='40' r='3.5' fill='%23FF6B35'/%3E%3C/svg%3E"
+    />
+
+    <!-- Typography: Space Grotesk, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="shorcut icon" href="r.jpg" type="image/x-icon" />
+
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
-    <div class="social-card">
-      <img src="rahul.jpeg" class="profile" />
-      <h2>Biswajit Biswal</h2>
-      <p>| Web Developer | Tech Enthusiast |</p>
-      <div class="skills">
-        <h3 class="S">skills</h3>
-        <ul>
-          <p>HTML, CSS , JAVA SCRIPT,C PROGRAMMING</p>
-        </ul>
-        <div class="social-media">
-          <h3 class="CONTACT">CONTACT WITH ME</h3>
-          <a href="https://github.com/biswajitbiswal-in" class="btn"
-            >🐙 GitHub</a
-          >
-          <br />
-          <a
-            href="https://www.instagram.com/_mr_rahul_045"
-            class="btn"
-            >📷 Instagram</a
-          >
-          <br />
-          <a href="https://www.linkedin.com/in/biswajit-biswal-in" class="btn">💼 LinkedIn</a>
-          <br />
-          <a href="https://www.facebook.com/share/1GHvapKJuJ/" class="btn">📘 Facebook</a>
+  <body id="top">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- Pure CSS Minimal Luxury Loading Curtain -->
+    <div class="loader" aria-hidden="true">
+      <div class="loader-inner">
+        <span class="loader-mark-mask">
+          <span class="loader-mark">BB<span class="accent">.</span></span>
+        </span>
+        <div class="loader-track">
+          <span class="loader-bar"></span>
         </div>
+        <span class="loader-label mono">LOADING</span>
       </div>
+    </div>
+
+    <!-- Atmospheric Lighting & Subtle Grain Texture -->
+    <div class="ambient-light" aria-hidden="true"></div>
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <!-- SECTION 01 — NAVIGATION (Floating Minimal Pill) -->
+    <header class="nav-shell">
+      <nav class="floating-nav" aria-label="Primary navigation">
+        <div class="nav-brand-group">
+          <a href="#top" class="nav-monogram" aria-label="Biswajit Biswal — Home">
+            BB<span class="accent">.</span>
+          </a>
+          <span class="nav-divider" aria-hidden="true"></span>
+          <span class="nav-identity mono">BISWAJIT</span>
+        </div>
+
+        <ul class="nav-links">
+          <li><a href="#technical-identity" class="nav-link">Stack</a></li>
+          <li><a href="#selected-work" class="nav-link">Work</a></li>
+          <li><a href="#exploring" class="nav-link">Journal</a></li>
+        </ul>
+
+        <a href="#connect" class="nav-cta">
+          <span>Connect</span>
+          <svg
+            class="icon-arrow"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M7 17 17 7" />
+            <path d="M7 7h10v10" />
+          </svg>
+        </a>
+      </nav>
+    </header>
+
+    <div class="page-frame">
+      <main id="main-content">
+        <!-- SECTION 02 — HERO / INTRODUCTION -->
+        <section class="hero" aria-labelledby="hero-name">
+          <div class="hero-copy">
+            <p class="hero-greeting">Hello, I'm</p>
+
+            <h1 id="hero-name" class="hero-name">
+              <span class="line-mask">
+                <span class="line-reveal line-reveal--1">BISWAJIT</span>
+              </span>
+              <span class="line-mask">
+                <span class="line-reveal line-reveal--2">
+                  BISWAL<span class="accent">.</span>
+                </span>
+              </span>
+            </h1>
+
+            <p class="hero-subtitle">Web Developer &amp; Tech Enthusiast.</p>
+            <p class="hero-statement">
+              I turn ideas into functional digital experiences.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#technical-identity" class="btn btn-primary">
+                <span>Explore my identity</span>
+                <svg
+                  class="icon-arrow"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 5v14" />
+                  <path d="m19 12-7 7-7-7" />
+                </svg>
+              </a>
+              <a href="#connect" class="btn btn-secondary">
+                <span>Connect with me</span>
+                <svg
+                  class="icon-arrow"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <figure class="hero-portrait">
+            <div class="portrait-aura" aria-hidden="true"></div>
+            <div class="portrait-frame">
+              <span class="frame-tick frame-tick--tl" aria-hidden="true"></span>
+              <span class="frame-tick frame-tick--tr" aria-hidden="true"></span>
+              <span class="frame-tick frame-tick--bl" aria-hidden="true"></span>
+              <span class="frame-tick frame-tick--br" aria-hidden="true"></span>
+
+              <img
+                src="profile.jpg"
+                alt="Portrait of Biswajit Biswal standing in front of the Computer Science and Engineering emblem at NIT Rourkela"
+                class="portrait-img"
+                width="1024"
+                height="768"
+                decoding="async"
+                fetchpriority="high"
+              />
+            </div>
+
+            <figcaption class="portrait-caption mono">
+              <span>FIG. 01 — BISWAJIT BISWAL</span>
+              <span>INDIA // 2026</span>
+            </figcaption>
+          </figure>
+        </section>
+
+        <!-- SECTION 03 — TECHNICAL IDENTITY (Hover or Click to Expand Stack) -->
+        <section
+          id="technical-identity"
+          class="section reveal-on-scroll"
+          aria-labelledby="technical-heading"
+        >
+          <header class="section-header">
+            <h2 id="technical-heading" class="section-eyebrow mono">
+              <span class="accent">01</span> / TECHNICAL IDENTITY
+            </h2>
+            <p class="section-aside mono">HOVER OR CLICK TO EXPAND</p>
+          </header>
+
+          <div class="editorial-matrix">
+            <!-- 01 — BUILD -->
+            <article class="matrix-row">
+              <input
+                type="checkbox"
+                id="stack-build"
+                class="matrix-toggle"
+                aria-label="Toggle Build skill stack"
+              />
+              <label for="stack-build" class="matrix-trigger">
+                <span class="matrix-num" aria-hidden="true">01</span>
+                <span class="matrix-heading-group">
+                  <span class="matrix-title">BUILD</span>
+                  <span class="matrix-desc">
+                    Core areas of software and interface engineering I work on.
+                  </span>
+                </span>
+                <span class="matrix-meta">
+                  <span class="matrix-count mono">05 AREAS</span>
+                  <span class="matrix-plus" aria-hidden="true"></span>
+                </span>
+              </label>
+
+              <div class="matrix-panel">
+                <div class="matrix-panel-inner">
+                  <ul class="matrix-items matrix-items--list">
+                    <li class="matrix-item">
+                      <span class="item-marker mono" aria-hidden="true">/</span>
+                      <span>Frontend Development</span>
+                    </li>
+                    <li class="matrix-item">
+                      <span class="item-marker mono" aria-hidden="true">/</span>
+                      <span>Backend Development</span>
+                    </li>
+                    <li class="matrix-item">
+                      <span class="item-marker mono" aria-hidden="true">/</span>
+                      <span>Full-Stack Development</span>
+                    </li>
+                    <li class="matrix-item">
+                      <span class="item-marker mono" aria-hidden="true">/</span>
+                      <span>Responsive UI</span>
+                    </li>
+                    <li class="matrix-item">
+                      <span class="item-marker mono" aria-hidden="true">/</span>
+                      <span>API Integration</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- 02 — TOOLKIT -->
+            <article class="matrix-row">
+              <input
+                type="checkbox"
+                id="stack-toolkit"
+                class="matrix-toggle"
+                aria-label="Toggle Toolkit skill stack"
+              />
+              <label for="stack-toolkit" class="matrix-trigger">
+                <span class="matrix-num" aria-hidden="true">02</span>
+                <span class="matrix-heading-group">
+                  <span class="matrix-title">TOOLKIT</span>
+                  <span class="matrix-desc">
+                    Languages, runtimes, and version-control tools in my workflow.
+                  </span>
+                </span>
+                <span class="matrix-meta">
+                  <span class="matrix-count mono">09 TOOLS</span>
+                  <span class="matrix-plus" aria-hidden="true"></span>
+                </span>
+              </label>
+
+              <div class="matrix-panel">
+                <div class="matrix-panel-inner">
+                  <ul class="matrix-items matrix-items--inline">
+                    <li class="token-item">HTML</li>
+                    <li class="token-item">CSS</li>
+                    <li class="token-item">JavaScript</li>
+                    <li class="token-item">React</li>
+                    <li class="token-item">Node.js</li>
+                    <li class="token-item">Python</li>
+                    <li class="token-item">C</li>
+                    <li class="token-item">Git</li>
+                    <li class="token-item">GitHub</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- 03 — EXPLORING -->
+            <article class="matrix-row">
+              <input
+                type="checkbox"
+                id="stack-exploring"
+                class="matrix-toggle"
+                aria-label="Toggle Exploring skill stack"
+              />
+              <label for="stack-exploring" class="matrix-trigger">
+                <span class="matrix-num" aria-hidden="true">03</span>
+                <span class="matrix-heading-group">
+                  <span class="matrix-title">EXPLORING</span>
+                  <span class="matrix-desc">
+                    Emerging intelligence systems I am actively studying and experimenting with.
+                  </span>
+                </span>
+                <span class="matrix-meta">
+                  <span class="matrix-count mono">04 TOPICS</span>
+                  <span class="matrix-plus" aria-hidden="true"></span>
+                </span>
+              </label>
+
+              <div class="matrix-panel">
+                <div class="matrix-panel-inner">
+                  <ul class="matrix-items matrix-items--list">
+                    <li class="matrix-item">
+                      <span class="item-marker mono" aria-hidden="true">+</span>
+                      <span>Artificial Intelligence</span>
+                    </li>
+                    <li class="matrix-item">
+                      <span class="item-marker mono" aria-hidden="true">+</span>
+                      <span>Machine Learning</span>
+                    </li>
+                    <li class="matrix-item">
+                      <span class="item-marker mono" aria-hidden="true">+</span>
+                      <span>Generative AI</span>
+                    </li>
+                    <li class="matrix-item">
+                      <span class="item-marker mono" aria-hidden="true">+</span>
+                      <span>Agentic AI</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- SECTION 04 — SELECTED WORK -->
+        <section
+          id="selected-work"
+          class="section reveal-on-scroll"
+          aria-labelledby="work-heading"
+        >
+          <header class="section-header">
+            <h2 id="work-heading" class="section-eyebrow mono">
+              <span class="accent">02</span> / SELECTED WORK
+            </h2>
+            <p class="section-aside mono">FEATURED PROJECT</p>
+          </header>
+
+          <div class="work-ledger">
+            <article class="work-row">
+              <span class="work-index mono">01</span>
+              <div class="work-body">
+                <h3 class="work-title">ProofBridge</h3>
+                <p class="work-desc">
+                  Web project focused on bridging ideas into structured, usable digital workflows.
+                </p>
+                <ul class="work-tags mono" aria-label="Technologies used">
+                  <li>Full-Stack</li>
+                  <li>JavaScript</li>
+                  <li>Web</li>
+                </ul>
+              </div>
+              <div class="work-links">
+                <a
+                  href="https://github.com/biswajitbiswal-in/proofBridge"
+                  class="work-link mono"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>GitHub</span>
+                  <svg
+                    class="icon-arrow"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 17 17 7" />
+                    <path d="M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- SECTION 05 — CURRENTLY EXPLORING (Technical Journal) -->
+        <section
+          id="exploring"
+          class="section reveal-on-scroll"
+          aria-labelledby="exploring-heading"
+        >
+          <header class="section-header">
+            <h2 id="exploring-heading" class="section-eyebrow mono">
+              <span class="accent">03</span> / CURRENTLY EXPLORING
+            </h2>
+            <p class="section-aside mono">TECHNICAL JOURNAL</p>
+          </header>
+
+          <ol class="journal-list">
+            <li class="journal-entry">
+              <span class="journal-log mono">LOG 01</span>
+              <h3 class="journal-topic">Full-Stack Development</h3>
+              <p class="journal-note">
+                Connecting responsive frontend architecture with clean backend APIs and data workflows.
+              </p>
+            </li>
+            <li class="journal-entry">
+              <span class="journal-log mono">LOG 02</span>
+              <h3 class="journal-topic">AI / ML</h3>
+              <p class="journal-note">
+                Learning foundational machine learning principles, model behavior, and real-world software integration.
+              </p>
+            </li>
+            <li class="journal-entry">
+              <span class="journal-log mono">LOG 03</span>
+              <h3 class="journal-topic">Generative AI</h3>
+              <p class="journal-note">
+                Exploring generative models, structured prompting, and modern AI-assisted digital experiences.
+              </p>
+            </li>
+            <li class="journal-entry">
+              <span class="journal-log mono">LOG 04</span>
+              <h3 class="journal-topic">Agentic AI</h3>
+              <p class="journal-note">
+                Studying autonomous multi-step systems and tool-using AI agents for practical problem solving.
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <!-- SECTION 06 — CONNECT / SOCIAL LINKS -->
+        <section
+          id="connect"
+          class="section reveal-on-scroll"
+          aria-labelledby="connect-heading"
+        >
+          <header class="section-header">
+            <h2 id="connect-heading" class="section-eyebrow mono">
+              <span class="accent">04</span> / CONNECT
+            </h2>
+            <p class="section-aside mono">DIRECT CHANNELS</p>
+          </header>
+
+          <nav class="connect-list" aria-label="Social and contact links">
+            <a
+              href="https://github.com/biswajitbiswal-in"
+              class="connect-row"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="connect-index mono">01</span>
+              <span class="connect-platform">
+                <svg
+                  class="connect-icon"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+                  />
+                </svg>
+                <span class="connect-name">GitHub</span>
+              </span>
+              <span class="connect-handle mono">@biswajitbiswal-in</span>
+              <span class="connect-arrow" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/biswajit-biswal-in"
+              class="connect-row"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="connect-index mono">02</span>
+              <span class="connect-platform">
+                <svg
+                  class="connect-icon"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"
+                  />
+                </svg>
+                <span class="connect-name">LinkedIn</span>
+              </span>
+              <span class="connect-handle mono">in/biswajit-biswal-in</span>
+              <span class="connect-arrow" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </span>
+            </a>
+
+            <a
+              href="https://www.instagram.com/_mr_rahul_045"
+              class="connect-row"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="connect-index mono">03</span>
+              <span class="connect-platform">
+                <svg
+                  class="connect-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+                  <circle cx="12" cy="12" r="4.2" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+                <span class="connect-name">Instagram</span>
+              </span>
+              <span class="connect-handle mono">@_mr_rahul_045</span>
+              <span class="connect-arrow" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </span>
+            </a>
+
+            <a
+              href="mailto:biswajitbiswal.in@gmail.com"
+              class="connect-row"
+            >
+              <span class="connect-index mono">04</span>
+              <span class="connect-platform">
+                <svg
+                  class="connect-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="2.5" y="4.5" width="19" height="15" rx="2" />
+                  <path d="m3.5 6.5 8.5 6.5 8.5-6.5" />
+                </svg>
+                <span class="connect-name">Email</span>
+              </span>
+              <span class="connect-handle mono">biswajitbiswal.in@gmail.com</span>
+              <span class="connect-arrow" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </span>
+            </a>
+          </nav>
+        </section>
+      </main>
+
+      <!-- SECTION 07 — FOOTER -->
+      <footer class="site-footer">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a href="#top" class="footer-monogram" aria-label="Biswajit Biswal — Back to top">
+              BB<span class="accent">.</span>
+            </a>
+            <p class="footer-statement mono">
+              BUILT WITH CURIOSITY.<br />
+              ALWAYS EVOLVING.
+            </p>
+          </div>
+
+          <a href="#top" class="back-to-top mono">
+            <span>BACK TO TOP</span>
+            <span class="top-arrow" aria-hidden="true">↑</span>
+          </a>
+        </div>
+
+        <div class="footer-bottom mono">
+          <span>© 2026 BISWAJIT BISWAL</span>
+          <span>WEB DEVELOPER &amp; TECH ENTHUSIAST</span>
+        </div>
+      </footer>
     </div>
   </body>
 </html>
