@@ -1,82 +1,58 @@
-# Biswajit Biswal
+<div align="center">
 
-```
- ┌──────────────────────────────────────────────────┐
- │                                                  │
- │   WEB DEVELOPER  &  TECH ENTHUSIAST              │
- │                                                  │
- │   I turn ideas into functional digital           │
- │   experiences.                                   │
- │                                                  │
- └──────────────────────────────────────────────────┘
-```
+# Hi, I’m Biswajit Biswal 👋
 
-> **Idea** ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ **Working product**
+### Web Developer & Tech Enthusiast
+
+I turn ideas into working digital products.
 
 [GitHub](https://github.com/biswajitbiswal-in) • [LinkedIn](https://www.linkedin.com/in/biswajit-biswal-in) • [Instagram](https://www.instagram.com/_mr_rahul_045) • [Email](mailto:biswajitbiswal.in@gmail.com)
 
----
-
-## 🧰 Stack
-
-### 🔨 Build
-*Core areas of software and interface engineering I work on.*
-
-- **Frontend** development
-- **Backend** development
-- **Full-stack** development
-- **Responsive** UI
-- **API** integration
-
-### 🧪 Toolkit
-*Languages, runtimes, and version-control tools in my workflow.*
-
-`HTML` `CSS` `JavaScript` `React` `Node.js` `Python` `C` `Git` `GitHub`
-
-### 🔭 Exploring
-*Emerging intelligence systems I am actively studying.*
-
-- 🧠 Artificial Intelligence
-- 📈 Machine Learning
-- ✨ Generative AI
-- 🤖 Agentic AI
+</div>
 
 ---
 
-## 🚀 Selected Work
+## 🚀 Featured Project
 
-### ProofBridge
+### [ProofBridge](https://github.com/biswajitbiswal-in/proofBridge): from reported problems to verified outcomes
 
-> Web project focused on bridging ideas into structured, usable digital workflows.
->
-> **Tags:** `Full-Stack` `JavaScript` `Web`
->
-> 👉 [View on GitHub](https://github.com/biswajitbiswal-in/proofBridge)
+An issue reporting platform for civic and campus facilities, where a repair needs **photo proof and human verification** before it counts as resolved.
 
----
+- 📸 Side-by-side review of the reported problem and the completed repair
+- 🛡️ Separate roles for reporters, maintenance staff and admins
+- 🔐 Serverless backend with password hashing and two-step OTP checks
 
-## 📓 Technical Journal
+`TypeScript` `React` `Vite` `Tailwind CSS` `MongoDB Atlas` `Vercel`
 
-| Log | Topic | What I'm doing |
-|:---:|:------|:---------------|
-| **01** | Full-Stack Development | Connecting responsive frontend architecture with clean backend APIs and data workflows. |
-| **02** | AI / ML | Learning foundational machine learning principles, model behavior, and real-world software integration. |
-| **03** | Generative AI | Exploring generative models, structured prompting, and modern AI-assisted digital experiences. |
-| **04** | Agentic AI | Studying autonomous multi-step systems and tool-using AI agents for practical problem solving. |
+**[🔗 Live app](https://proofbridge-one.vercel.app/)** · **[💻 Source code](https://github.com/biswajitbiswal-in/proofBridge)**
 
 ---
 
-## 📬 Connect
+## 🧰 Tech Stack
 
-| | Platform | Handle |
-|:-:|:---------|:-------|
-| 🐙 | [GitHub](https://github.com/biswajitbiswal-in) | @biswajitbiswal-in |
-| 💼 | [LinkedIn](https://www.linkedin.com/in/biswajit-biswal-in) | in/biswajit-biswal-in |
-| 📸 | [Instagram](https://www.instagram.com/_mr_rahul_045) | @_mr_rahul_045 |
-| ✉️ | [Email](mailto:biswajitbiswal.in@gmail.com) | biswajitbiswal.in@gmail.com |
+**Languages**
+
+`HTML` `CSS` `JavaScript` `TypeScript` `Python` `C`
+
+**Frameworks, data and tools**
+
+`React` `Node.js` `MongoDB` `Git` `GitHub`
 
 ---
 
-**BB.** *Built with curiosity. Always evolving.*
+## 🔭 Currently Exploring
 
-© 2026 Biswajit Biswal
+| Area | Focus |
+|:-----|:------|
+| 🌐 **Full-Stack** | Connecting responsive frontends with clean APIs and data workflows |
+| 📈 **AI / ML** | Core machine learning principles and model behavior |
+| ✨ **Generative AI** | Generative models and structured prompting |
+| 🤖 **Agentic AI** | Multi-step, tool-using agents for practical problems |
+
+---
+
+<div align="center">
+
+**Built with curiosity. Always evolving.**
+
+</div>
